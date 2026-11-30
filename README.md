@@ -1,5 +1,13 @@
 # QuotaDock
 
+## Windows 移植
+
+新增的 Windows 原生实现位于 [`Windows/`](Windows/README.md)，包含托盘、完整悬浮窗、横向迷你条、竖向侧边条、额度历史、预测与提醒。使用 .NET 10 / WinForms 构建，仍通过本机 Codex helper 的 app-server 获取额度。
+
+构建与本机数据说明见 [Windows README](Windows/README.md)，实现对应关系和已知差异见 [PARITY](Windows/PARITY.md)，测试范围见 [VALIDATION](Windows/VALIDATION.md)。原有 macOS 源码和构建脚本保留。
+
+## macOS
+
 QuotaDock 是一个原生 macOS 菜单栏额度监控工具。它通过本机 Codex helper 的 app-server 接口读取额度窗口，在桌面边缘显示剩余额度，并用本地历史数据绘制消耗曲线和预计见底时间。
 
 当 5 小时额度和周额度同时变化时，单看当前百分比很难判断消耗节奏。QuotaDock 把短窗口、长窗口、下一次重置和历史速率放在同一处，帮助你观察使用情况并规划工作。

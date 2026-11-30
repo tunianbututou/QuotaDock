@@ -19,3 +19,15 @@ work/
 .workbuddy/
 .codex/
 .claude/
+.tools/
+**/bin/
+**/obj/
+Windows/artifacts/
+Windows/test-results/
+Windows/.build-final/
+Windows/.build-follow/
+.artifacts/
+Windows/TEST-REPORT.md
+Windows/FOLLOWUP-TEST-REPORT.md
+Windows/RTL-MOTION-TEST-REPORT.md
+Windows/INPUT-RECOVERY-FIX.md
